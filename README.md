@@ -75,7 +75,7 @@ English, Spanish, Brazilian and European Portuguese, French, German, Italian and
 
 ## Plans
 
-- **Smartivi Basic: free, no ads.** Every channel of your playlist with now and next, the guide for the next few hours, multiview of two channels, and your phone as the remote.
+- **Smartivi Basic: free, no ads.** Every channel of your playlist with now and next, the guide for the next few hours, favorites, search with a sentence, your iPhone as the remote and parental controls.
 - **Smartivi Premium** adds the full guide, channels without a guide filled in, movies and series, catch-up, reminders, your teams, multiview, sync, Picture in Picture and every theme. **€2.99 a month, €14.99 a year with 7 days free, or €29.99 once** (launch price). One purchase covers all your Apple devices, with no device limit; yearly and lifetime are shared with your family. The App Store shows the price in your currency.
 
 ## Questions
