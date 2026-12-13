@@ -18,10 +18,10 @@
   <a href="https://smartivi.app/help/">Help</a>
 </p>
 
-<p align="center"><i>Coming soon to the App Store.</i></p>
+<p align="center"><a href="https://apps.apple.com/app/id6829833748">Download on the App Store</a></p>
 
 > [!IMPORTANT]
-> **Smartivi doesn't include channels.** It's a player: bring the M3U playlist or Xtream Codes login from your TV provider, or start with free, legal TV and radio.
+> **Smartivi doesn't include channels.** It's a player: bring the M3U playlist or Xtream Codes login from your TV provider.
 
 ## A guide that does the work
 
@@ -46,7 +46,6 @@
 | 📱 **Your iPhone as the remote** | Pick a channel on your phone and it plays on the Apple TV or Mac |
 | ☁️ **Synced with iCloud** | Add a playlist once and it's on all your devices; on Apple TV, add it by scanning a QR code |
 | 🎙️ **Siri, Spotlight and widgets** | Plus the Dynamic Island, Handoff, AirPlay, Picture in Picture and Control Center |
-| 📻 **Radio from around the world** | The most popular stations in your country, from open, legal directories. Free |
 | 🔒 **Make it yours** | Favorites, rename, reorder and hide, only the countries you want, themes, and a PIN for what the kids shouldn't see |
 
 ## Screenshots
@@ -76,19 +75,19 @@ English, Spanish, Brazilian and European Portuguese, French, German, Italian and
 
 ## Plans
 
-- **Smartivi Basic: free, no ads.** Free, legal TV and radio, every channel of your playlist with now and next, the guide for the next few hours, favorites, search with a sentence, your iPhone as the remote and parental controls.
+- **Smartivi Basic: free, no ads.** Every channel of your playlist with now and next, the guide for the next few hours, multiview of two channels, and your phone as the remote.
 - **Smartivi Premium** adds the full guide, channels without a guide filled in, movies and series, catch-up, reminders, your teams, multiview, sync, Picture in Picture and every theme. **€2.99 a month, €14.99 a year with 7 days free, or €29.99 once** (launch price). One purchase covers all your Apple devices, with no device limit; yearly and lifetime are shared with your family. The App Store shows the price in your currency.
 
 ## Questions
 
 <details><summary><b>Does Smartivi include channels?</b></summary>
 
-No. Smartivi is a player: you add the playlist from your TV provider. It also includes free public TV channels and radio stations from open, legal directories.
+No. Smartivi is a player: you add the playlist from your TV provider.
 </details>
 
 <details><summary><b>What do I need to use it?</b></summary>
 
-A playlist link (M3U or M3U8) or the login for an Xtream Codes account, from your provider. Without one you can still watch the free channels and listen to radio.
+A playlist link from your TV provider, or an Xtream Codes login.
 </details>
 
 <details><summary><b>Does it play 4K and HDR?</b></summary>
